@@ -50,5 +50,5 @@
 
   <!-- deps for merge dtb support -->
   <project path="kernel/platform/kernel-6.6/external/dtc" name="LineageOS/android_external_dtc" groups="kernel-platform,kernel-platform-66" />
-  <project path="kernel/platform/kernel-6.6/system/tools/dtbtool" name="LineageOS/android_system_tools_dtbtool" groups="kernel-platform,kernel-platform-66" />
+  <project path="kernel/platform/kernel-6.6/system/tools/dtbtool" name="LineageOS/android_system_tools_dtbtool" revision="lineage-24.0" groups="kernel-platform,kernel-platform-66" />
 </manifest>
